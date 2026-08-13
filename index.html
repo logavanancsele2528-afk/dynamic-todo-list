@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <div class="header">
+        <h1>✨ Task Manager</h1>
+        <p>Organize your day, one task at a time.</p>
+    </div>
+
+    <div class="add-box">
+
+        <input 
+            type="text" 
+            id="taskInput" 
+            placeholder="What needs to be done?"
+        >
+
+        <select id="priority">
+            <option value="Low">Low</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="High">High</option>
+        </select>
+
+        <button id="addTask">＋ Add</button>
+
+    </div>
+
+    <div class="stats">
+
+        <div>
+            <span id="total">0</span>
+            <small>Total</small>
+        </div>
+
+        <div>
+            <span id="completed">0</span>
+            <small>Completed</small>
+        </div>
+
+        <div>
+            <span id="pending">0</span>
+            <small>Pending</small>
+        </div>
+
+    </div>
+
+    <div class="filters">
+
+        <button class="filter active" data-filter="all">
+            All
+        </button>
+
+        <button class="filter" data-filter="pending">
+            Pending
+        </button>
+
+        <button class="filter" data-filter="completed">
+            Completed
+        </button>
+
+    </div>
+
+    <div id="taskContainer"></div>
+
+    <div id="empty">
+        🎉 No tasks here!
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
